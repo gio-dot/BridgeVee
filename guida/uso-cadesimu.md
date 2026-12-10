@@ -18,4 +18,4 @@ Per collegare **CADeSIMU** con le scene di **BridgeVee** facciamo uso delle tabe
 
 - Da ora in poi potrò usare quelle sigle in tutti i contatti e bobine dello schema (o transizioni e uscite se uso il Grafcet) per creare l'automazione necessaria.
 
-- Per avviare la simulazione devo premere la `freccina verde`  in CADeSIMU e il pulsante `Connetti CadeSimu` in BridgeVee (**punti 4 in figura**).
+- Per avviare la simulazione devo premere la `freccina verde`  in CADeSIMU e il pulsante `Connetti` in BridgeVee, scegliendo **CadeSimu**, (**punti 4 in figura**).

@@ -34,7 +34,7 @@ Se sul proprio PC è installato **Festo EasyVeep (facoltativo)**, le scene di qu
 1. Scegli la scena dall'elenco in alto.
 2. A destra vedi gli **ingressi** (sensori, verso il PLC) e le **uscite** (attuatori, dal PLC).
 3. Senza PLC (tramite EasyPort) o CadeSimu collegati la scena esegue da sola una demo (**AUTO**); con **MANUALE** puoi attivare le uscite a mano.
-4. Con un PLC (tramite EasyPort) o CadeSimu: apri le Impostazioni, scegli la sorgente (EasyPort o CADe_SIMU) e premi il pulsante verde **Connetti**.
+4. Con un PLC (tramite EasyPort), CadeSimu o DotCAD: premi il pulsante verde **Connetti** accanto all'elenco delle scene e scegli il collegamento.
 
 Il manuale completo sarà disponibile qui: _(link in arrivo)_.
 

@@ -8,7 +8,7 @@ nav_order: 2
 
 ## La schermata
 
-- **In alto**: l'elenco delle scene, il pulsante di collegamento (**Connetti EasyPort** o **Connetti CadeSimu**) e l'ingranaggio delle impostazioni.
+- **In alto**: l'elenco delle scene, il pulsante di collegamento (**Connetti**) e l'ingranaggio delle impostazioni.
   Nell'elenco le scene di BridgeVee sono in testa; dopo una linea di separazione, sotto **SCENE FESTO** e in azzurro, ci sono quelle di EasyVeep.
 
   ![Elenco delle scene]({{ site.baseurl }}/assets/scene/menu-scene.png)
@@ -28,8 +28,8 @@ Senza PLC collegato compaiono in alto **DEMO**, **AUTO** e **MANUALE**.
 
 ## Con un PLC
 
-1. Apri le **Impostazioni** (l'ingranaggio) e scegli la sorgente: **EasyPort** o **CadeSimu** (si cambia solo da scollegati).
-2. Premi il pulsante verde **Connetti...** in alto. Da quel momento le uscite le comanda il PLC e la demo si ferma.
+1. Premi il pulsante verde **Connetti** in alto.
+2. Nel riquadro scegli il collegamento: **EasyPort** (grigio), **CadeSimu** (rosso) o **DotCAD** (blu). Da quel momento le uscite le comanda il PLC e la demo si ferma.
 3. Per scollegarti premi **Disconnetti**.
 
 **EasyPort**: collega la scheda al PC con il cavo USB e scegli la porta quando richiesto.
@@ -50,7 +50,6 @@ L'ingranaggio in alto a destra apre il pannello delle impostazioni.
 
 ![Impostazioni]({{ site.baseurl }}/assets/scene/impostazioni.png)
 
-- **Collegamento I/O**: EasyPort o CadeSimu (si cambia solo da scollegati).
 - **Cartella dei modelli (flash)**: la cartella `flash` di EasyVeep (**Cambia cartella...**). Viene ricordata.
 - **Scene aggiunte a mano**: **Apri cartella**, copia lì i file `.swf` e premi **Aggiorna elenco**.
 - **Aggiornamenti**: **Cerca** per controllare a mano scene e programma.
