@@ -14,4 +14,14 @@ document.addEventListener('DOMContentLoaded', function () {
     if (tl) tl.classList.add('bv-section');
   });
 });
+
+/* Link a DotCAD subito dopo l'ultima voce del menu laterale. */
+document.addEventListener('DOMContentLoaded', function () {
+  var nav = document.querySelector('.site-nav');
+  if (!nav) return;
+  var d = document.createElement('div');
+  d.className = 'bv-collegati';
+  d.innerHTML = '<span>CAD e simulatore elettrotecnico</span><a href="https://gio-dot.github.io/DotCAD/" target="_blank" rel="noopener"><img src="{{ '/assets/icon/dotcad.png' | relative_url }}" alt="">DotCAD &#8599;</a>';
+  nav.appendChild(d);
+});
 </script>
