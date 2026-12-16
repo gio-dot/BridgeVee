@@ -43,3 +43,10 @@ th { font-weight: 700; background: #e7f1ec; }
   .side-bar + .main { margin-left: 17.8rem; }
   .site-nav, .site-header, .site-footer { width: 17.8rem; }
 }
+
+// Link a DotCAD in fondo al menu laterale (_includes/nav_footer_custom.html).
+.bv-collegati { margin: 1.2rem 1rem 0; padding-top: 0.8rem; border-top: 1px solid #e1e4e8; }
+.bv-collegati span { display: block; padding: 0 0.2rem 0.4rem; font-size: 0.7rem; color: #6a737d; }
+.bv-collegati a { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.6rem; border: 1px solid #d0d7de; border-radius: 8px; color: #24292e; font-weight: 600; text-decoration: none; }
+.bv-collegati a:hover { background: #f1f4f2; }
+.bv-collegati img { width: 24px; height: 24px; }
