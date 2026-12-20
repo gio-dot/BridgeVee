@@ -8,7 +8,7 @@ nav_order: 2
 
 ## La schermata
 
-- **In alto**: l'elenco delle scene, il pulsante di collegamento (**Connetti**) e l'ingranaggio delle impostazioni.
+- **In alto**: l'elenco delle scene, il pulsante di collegamento (**Connetti**), l'**altoparlante** (suoni accesi o spenti, per tutte le scene), il pulsante 🌐 che apre questo sito e l'ingranaggio delle impostazioni.
   Nell'elenco le scene di BridgeVee sono in testa; dopo una linea di separazione, sotto **SCENE FESTO** e in azzurro, ci sono quelle di EasyVeep.
 
   ![Elenco delle scene]({{ site.baseurl }}/assets/scene/menu-scene.png)
@@ -29,7 +29,7 @@ Senza PLC collegato compaiono in alto **DEMO**, **AUTO** e **MANUALE**.
 ## Con un PLC
 
 1. Premi il pulsante verde **Connetti** in alto.
-2. Nel riquadro scegli il collegamento: **EasyPort** (grigio), **CadeSimu** (rosso) o **DotCAD** (blu). Da quel momento le uscite le comanda il PLC e la demo si ferma.
+2. Nel riquadro scegli il collegamento: **DotCAD** (blu), **EasyPort** (grigio) o **CadeSimu** (rosso). Da quel momento le uscite le comanda il PLC e la demo si ferma.
 3. Per scollegarti premi **Disconnetti**.
 
 **EasyPort**: collega la scheda al PC con il cavo USB e scegli la porta quando richiesto.
@@ -38,10 +38,10 @@ Senza PLC collegato compaiono in alto **DEMO**, **AUTO** e **MANUALE**.
 
 ## Velocità e PC lenti
 
-- **Velocità** (0,5 / 1 / 2 / 3 / 4): rallenta nastri, carrelli e cancelli. 4 è la velocità originale, **1 (predefinito) un quarto**. Utile con i PC lenti o con sistemi di controllo lenti.
+- **Velocità** (0,5 / 1 / 2 / 3 / 4): rallenta nastri, carrelli e cancelli. 4 è la velocità originale, 1 un quarto; **il valore predefinito è 3** (tre quarti). Utile con i PC lenti o con sistemi di controllo lenti.
 - **Vel. dinamica**: gli oggetti vanno a velocità piena e rallentano al livello scelto solo vicino ai sensori.
 - Le scelte restano memorizzate per ogni scena.
-- **Filtro uscite CadeSimu** (in fondo alla colonna ingressi/uscite, per ogni scena): con la spunta **Default** tutto funziona come al solito. Se su un PC lento le uscite hanno dei "buchi" (si spengono e si riaccendono per un istante), togli la spunta e scrivi un tempo in millisecondi, da 40 a 2000 (per esempio 150): uno spegnimento arriva alla scena solo se dura almeno quel tempo. Le accensioni non vengono ritardate.
+- **Filtro uscite CadeSimu** (nelle Impostazioni; vale per la scena aperta): con la spunta **Default** tutto funziona come al solito. Se su un PC lento le uscite hanno dei "buchi" (si spengono e si riaccendono per un istante), togli la spunta e scrivi un tempo in millisecondi, da 40 a 2000 (per esempio 150): uno spegnimento arriva alla scena solo se dura almeno quel tempo. Le accensioni non vengono ritardate.
 - Alcune scene hanno sensori **trascinabili con il mouse** (per esempio Linea yogurt e Centro di lavorazione) per compensare il ritardo dei sistemi di controllo lenti: i dettagli sono nelle pagine delle scene. Un doppio clic sul sensore lo riporta alla posizione standard.
 
 ## Impostazioni
