@@ -40,6 +40,11 @@ Le versioni sono due, indipendenti: il **programma (Core)** e il **pacchetto sce
 
 ## Scene
 
+**2026.12.1** (richiede Core 1.6.0 o successivo; i suoni richiedono Core 1.6.8)
+
+- Linea imbottigliamento: «operazione completata» indipendente per ogni stazione (I1.0–I1.3; I0.6 non è più usato).
+- Linea imbottigliamento: avviso se il nastro riparte con una bottiglia non ancora lavorata; aggiunti i suoni.
+
 **2026.11.9** (richiede Core 1.6.0 o successivo; i suoni richiedono Core 1.6.8)
 
 - Nuove: 21 · Nastro trasportatore semplice e 22 · Due nastri trasportatori.
