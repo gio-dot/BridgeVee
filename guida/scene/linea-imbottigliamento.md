@@ -12,6 +12,8 @@ Linea di imbottigliamento del vino in vista frontale (ispirata al modello Festo 
 
 ![Linea imbottigliamento]({{ site.baseurl }}/assets/scene/linea-imbottigliamento.png)
 
+La scena ha i suoni (nastro, vino che scende, tappatrice, motorini di collarino ed etichetta): si accendono e si spengono con l'**altoparlante** in alto (Core 1.6.8 o successivo).
+
 ## Ingressi (sensori verso il PLC)
 
 | Indirizzo | Descrizione |
@@ -22,8 +24,11 @@ Linea di imbottigliamento del vino in vista frontale (ispirata al modello Festo 
 | I0.3 | Bottiglia all'etichettatrice S4 |
 | I0.4 | Bottiglia scura (rosso) |
 | I0.5 | Bottiglia chiara (bianco) |
-| I0.6 | Operazione completata |
 | I0.7 | Fine linea (bottiglia in uscita) |
+| I1.0 | Operazione completata S1 (riempimento) |
+| I1.1 | Operazione completata S2 (tappatura) |
+| I1.2 | Operazione completata S3 (collarino) |
+| I1.3 | Operazione completata S4 (etichetta) |
 | I1.4 | Pulsante Start |
 | I1.5 | Pulsante Stop |
 | I1.6 | Pulsante di emergenza |
@@ -53,4 +58,4 @@ Senza PLC la linea si comporta come se fosse comandata: lavora le bottiglie pres
 
 ### Comandata da **CadeSimu** o da un **PLC** (EasyPort)
 
-Il PLC comanda il motore del nastro e le stazioni in base ai sensori: legge il colore della bottiglia (scura o chiara) prima della stazione 1 e sceglie il dosatore e le etichette giuste (rosso o bianco), comanda la pressa del tappo e usa «Operazione completata» e «Fine linea» per far avanzare il nastro.
+Il PLC comanda il motore del nastro e le stazioni in base ai sensori: legge il colore della bottiglia (scura o chiara) prima della stazione 1 e sceglie il dosatore e le etichette giuste (rosso o bianco), comanda la pressa del tappo e usa le quattro «Operazione completata» (una per stazione, indipendenti) e «Fine linea» per far avanzare il nastro. Se il nastro viene fatto ripartire con una bottiglia in una stazione che non ha ancora completato l'operazione, compare un avviso con il numero della stazione.
